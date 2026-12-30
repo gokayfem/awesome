@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "This citation identifies the gokayfem fork. Please also cite the original project at https://github.com/sindresorhus/awesome."
+title: "awesome (gokayfem fork of sindresorhus/awesome)"
+type: dataset
+authors:
+  - name: "sindresorhus/awesome contributors"
+  - given-names: "Gökay"
+    family-names: "Aydoğan"
+    alias: gokayfem
+    affiliation: "fal.ai"
+    email: "gokay@fal.ai"
+    orcid: "https://orcid.org/0000-0002-2343-9433"
+    website: "https://www.researchgate.net/profile/Goekay-Aydogan-2"
+repository-code: "https://github.com/gokayfem/awesome"
+url: "https://github.com/gokayfem/awesome"
+date-released: 2024-03-18
+license: CC0-1.0
